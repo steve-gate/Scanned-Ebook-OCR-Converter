@@ -1,0 +1,6 @@
+{
+  "name": "Scanned Ebook OCR Converter",
+  "description": "Phần mềm chuyển đổi ebook scan sang PDF và EPUB tìm kiếm được bằng OCR tiếng Việt với công nghệ AI và công cụ chỉnh sửa bố cục trang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
